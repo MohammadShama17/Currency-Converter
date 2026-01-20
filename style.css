@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f4e4ba, #f1c6e7);
+}
+
+/* Main Card */
+.container {
+  background: #ffffff;
+  padding: 2.2rem;
+  border-radius: 1.2rem;
+  width: 340px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Title */
+.container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+  letter-spacing: 0.5px;
+}
+
+/* Form spacing */
+form {
+  margin-top: 1rem;
+}
+
+/* Input + Button common */
+form select,
+form button,
+form input {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.8rem;
+}
+
+/* Amount input */
+form input {
+  height: 3rem;
+  padding-left: 0.75rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-top: 0.4rem;
+}
+
+/* Dropdown section */
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.8rem;
+}
+
+/* Swap icon */
+.dropdown i {
+  font-size: 1.4rem;
+  color: #af4d98;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.dropdown i:hover {
+  transform: rotate(180deg);
+}
+
+/* Flag + select */
+.select-container {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1px solid #ddd;
+  border-radius: 0.6rem;
+  padding: 0.3rem 0.4rem;
+  background: #fafafa;
+}
+
+.select-container img {
+  width: 28px;
+}
+
+.select-container select {
+  font-size: 1rem;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Result message */
+.msg {
+  margin: 1.8rem 0;
+  padding: 0.8rem;
+  background: #f9eef6;
+  border-radius: 0.6rem;
+  text-align: center;
+  font-weight: 600;
+  color: #6a1b5d;
+}
+
+/* Button */
+form button {
+  height: 3rem;
+  background: linear-gradient(135deg, #af4d98, #d66fbf);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(175, 77, 152, 0.4);
+}
